@@ -7,7 +7,7 @@ api.kakuzei.com provides a REST API for accessing pictures.
 ### Requirements
 
 * Docker
-* Ruby 4.0.10 with bundler
+* Ruby 4.1.0 with bundler
 
 ### Quickstart
 
